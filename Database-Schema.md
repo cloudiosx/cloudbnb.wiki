@@ -1,0 +1,1 @@
+![DB Schema](https://res.cloudinary.com/dbtsjperv/image/upload/v1636975587/cloudbnb_1_put4ib.png)
